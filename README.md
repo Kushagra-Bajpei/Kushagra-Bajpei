@@ -170,7 +170,7 @@ Kushagra-Bajpei@github:~$ ./welcome.sh
 <!-- <img src="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />   -->
  <!-- </div>  -->
  
-<h3 align="center">👾 Pac-Man Contribution Graph</h3>
+<!-- <h3 align="center">👾 Pac-Man Contribution Graph</h3>
 
 <p align="center">
   <picture>
@@ -184,12 +184,25 @@ Kushagra-Bajpei@github:~$ ./welcome.sh
       alt="Pac-Man Contribution Graph"
       src="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/pacman-contribution-graph.svg">
   </picture>
-</p> 
-<!-- ## 👾 Pac-Man Contribution Graph
+</p>  -->
 
-<!-- <p align="center">
-  <img src="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Graph" />
-</p> --> -->
+<h2 align="center">👾 Pac-Man Contribution Graph</h2>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/pacman-contribution-graph-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/pacman-contribution-graph.svg"
+  />
+  <img
+    alt="Pac-Man Contribution Graph"
+    src="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/pacman-contribution-graph.svg"
+    width="100%"
+  />
+</picture>
 
 
 ---
