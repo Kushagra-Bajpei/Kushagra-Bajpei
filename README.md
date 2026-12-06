@@ -166,9 +166,26 @@ Kushagra-Bajpei@github:~$ ./welcome.sh
 <br>
 
 ### 🐍 Contribution Snake 
- <div align="center"> 
-<img src="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />  
-</div>    
+ <!-- <div align="center"> -->
+<!-- <img src="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />   -->
+ <!-- </div>  -->
+ 
+<h3 align="center">👾 Pac-Man Contribution Graph</h3>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/pacman-contribution-graph-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/pacman-contribution-graph.svg">
+    <img
+      alt="Pac-Man Contribution Graph"
+      src="https://raw.githubusercontent.com/Kushagra-Bajpei/Kushagra-Bajpei/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
 
 ---
 
